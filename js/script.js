@@ -42,6 +42,15 @@
     var finished = false;
     var skipBtn = curtain.querySelector('[data-intro-skip]');
 
+    var isMobileViewport = window.innerWidth < 768;
+    var exitDelay = isMobileViewport ? 340 : 520;
+    var wordmarkAt = isMobileViewport ? 20 : 30;
+    var frameAt = isMobileViewport ? 300 : 520;
+    var expandAt = isMobileViewport ? 660 : 1220;
+    var revealHeroAt = isMobileViewport ? 940 : 1780;
+    var finishAt = isMobileViewport ? 1160 : 2180;
+    var failsafeAt = isMobileViewport ? 1800 : 3000;
+
     function cleanup() {
       if (finished) return;
       finished = true;
@@ -51,7 +60,7 @@
       setTimeout(function () {
         curtain.classList.remove('is-running', 'stage-wordmark', 'stage-frame', 'stage-expand', 'is-exiting');
         curtain.hidden = true;
-      }, 520);
+      }, exitDelay);
     }
 
     document.body.classList.add('intro-pending-hero');
@@ -60,22 +69,22 @@
 
     timers.push(setTimeout(function () {
       curtain.classList.add('stage-wordmark');
-    }, 30));
+    }, wordmarkAt));
 
     timers.push(setTimeout(function () {
       curtain.classList.add('stage-frame');
-    }, 520));
+    }, frameAt));
 
     timers.push(setTimeout(function () {
       curtain.classList.add('stage-expand');
-    }, 1220));
+    }, expandAt));
 
     timers.push(setTimeout(function () {
       document.body.classList.remove('intro-pending-hero');
-    }, 1780));
+    }, revealHeroAt));
 
-    timers.push(setTimeout(cleanup, 2180));
-    timers.push(setTimeout(cleanup, 3000));
+    timers.push(setTimeout(cleanup, finishAt));
+    timers.push(setTimeout(cleanup, failsafeAt));
 
     if (skipBtn) {
       skipBtn.addEventListener('click', cleanup);
@@ -181,27 +190,96 @@
     window.addEventListener('resize', requestTick, { passive: true });
   }
 
-  /* 3. Mobile Navigation Drawer
+  /* 3. Animated Mobile Navigation Overlay (Safe Rapid-Tap & A11y Focus Lock)
      ====================================================================== */
   function initMobileNav() {
     var toggle = document.querySelector('[data-nav-toggle]');
     var drawer = document.querySelector('[data-mobile-drawer]');
     if (!toggle || !drawer) return;
 
-    function setOpen(isOpen) {
-      toggle.setAttribute('aria-expanded', String(isOpen));
-      toggle.textContent = isOpen ? 'Close' : 'Menu';
-      drawer.hidden = !isOpen;
-      document.body.style.overflow = isOpen ? 'hidden' : '';
+    var mainEl = document.getElementById('main-content');
+    var footerEl = document.querySelector('.site-footer');
+    var closeTimer = null;
+    var isOpenState = false;
+
+    function setBackgroundBlocked(blocked) {
+      [mainEl, footerEl].forEach(function (el) {
+        if (!el) return;
+        if (blocked) {
+          el.setAttribute('aria-hidden', 'true');
+          if ('inert' in el) el.inert = true;
+        } else {
+          el.removeAttribute('aria-hidden');
+          if ('inert' in el) el.inert = false;
+        }
+      });
     }
 
+    function setOpen(isOpen, options) {
+      options = options || {};
+      if (closeTimer) {
+        clearTimeout(closeTimer);
+        closeTimer = null;
+      }
+
+      isOpenState = isOpen;
+      toggle.setAttribute('aria-expanded', String(isOpen));
+      toggle.setAttribute('aria-label', isOpen ? 'Close navigation menu' : 'Open navigation menu');
+
+      if (isOpen) {
+        drawer.hidden = false;
+        drawer.setAttribute('aria-hidden', 'false');
+        document.documentElement.classList.add('nav-scroll-locked');
+        document.body.classList.add('nav-open');
+        setBackgroundBlocked(true);
+
+        if (prefersReducedMotion || options.immediate) {
+          drawer.classList.add('is-open');
+        } else {
+          void drawer.offsetWidth;
+          window.requestAnimationFrame(function () {
+            if (isOpenState) {
+              drawer.classList.add('is-open');
+            }
+          });
+        }
+
+        if (options.focusFirstLink) {
+          var firstLink = drawer.querySelector('a');
+          if (firstLink) {
+            setTimeout(function () {
+              if (isOpenState) firstLink.focus();
+            }, prefersReducedMotion ? 0 : 120);
+          }
+        }
+      } else {
+        drawer.classList.remove('is-open');
+        drawer.setAttribute('aria-hidden', 'true');
+        document.body.classList.remove('nav-open');
+        document.documentElement.classList.remove('nav-scroll-locked');
+        setBackgroundBlocked(false);
+
+        if (prefersReducedMotion || options.immediate) {
+          drawer.hidden = true;
+        } else {
+          closeTimer = setTimeout(function () {
+            if (!isOpenState) {
+              drawer.hidden = true;
+            }
+            closeTimer = null;
+          }, 430);
+        }
+      }
+    }
+
+    drawer.setAttribute('aria-hidden', String(drawer.hidden));
+
     toggle.addEventListener('click', function () {
-      var expanded = toggle.getAttribute('aria-expanded') === 'true';
-      setOpen(!expanded);
+      setOpen(!isOpenState, { focusFirstLink: !isOpenState && !window.matchMedia('(pointer: coarse)').matches });
     });
 
     document.addEventListener('keydown', function (event) {
-      if (event.key === 'Escape' && !drawer.hidden) {
+      if (event.key === 'Escape' && isOpenState) {
         setOpen(false);
         toggle.focus();
       }
@@ -210,13 +288,19 @@
     var drawerLinks = drawer.querySelectorAll('a');
     drawerLinks.forEach(function (link) {
       link.addEventListener('click', function () {
-        setOpen(false);
+        setOpen(false, { immediate: true });
       });
     });
 
     window.addEventListener('resize', function () {
-      if (window.innerWidth >= 960 && !drawer.hidden) {
-        setOpen(false);
+      if (window.innerWidth >= 960 && isOpenState) {
+        setOpen(false, { immediate: true });
+      }
+    });
+
+    window.addEventListener('pageshow', function () {
+      if (isOpenState || document.body.classList.contains('nav-open')) {
+        setOpen(false, { immediate: true });
       }
     });
   }
