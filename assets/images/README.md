@@ -1,0 +1,30 @@
+# Images Directory
+
+Page-exclusive local visual assets stored here for GitHub Pages performance and zero image repetition across pages:
+
+- `hero-workspace.jpg` — Full-bleed hero workspace photography (`index.html` only)
+- `home-analytics-studio.jpg` — Dark analytical workstation photography (`index.html` only)
+- `home-finance-grid.svg` — Structural Finance & Analytics schematic (`index.html` only)
+- `about-editorial.jpg` — Full-bleed hero architectural study & reading corner (`about.html` only)
+- `preetham-koppula.jpg` — Conservatively enhanced square portrait photograph of Preetham Koppula (`about.html` only; 858x858, derived locally from `preetham-koppula-original.jpg` with facial features preserved)
+- `preetham-koppula-original.jpg` — Original untouched 429x429 portrait photograph preserved separately
+- `services-architecture.jpg` — Full-bleed hero atrium architecture (`services.html` only)
+- `plate-analytics-architecture.svg` — Service deliverable pipeline schematic (`services.html` only)
+- `training-studio.jpg` — Full-bleed hero executive seminar & study room (`training.html` only)
+- `plate-training-skills.svg` — Finance & Technical divisions visual map (`training.html` only)
+- `projects-hero.jpg` — Full-bleed hero dusk financial analytics studio (`projects.html` only)
+- `case-asian-paints-dcf.svg` — Sanitized analytical visual for Asian Paints DCF Valuation case study (`projects.html` only)
+- `case-jindal-stainless-forecast.svg` — Sanitized analytical visual for Jindal Stainless Historical FS & Forecasting case study (`projects.html` only)
+- `dashboard-restaurant-analytics.jpg` — Completed Power BI Restaurant Analytics Dashboard screenshot (`projects.html` only; 967x547)
+- `dashboard-mutual-funds.png` — Completed Power BI Mutual Funds Analytics Dashboard screenshot (`projects.html` only; 956x539)
+- `dashboard-shark-tank-india.jpg` — Completed Power BI Shark Tank India Investment Dashboard screenshot (`projects.html` only; 1024x580)
+- `dashboard-adidas-sales.jpg` — Completed Tableau Desktop Public Edition Adidas Sales Dashboard screenshot (`projects.html` only; 1024x576)
+- `cert-microsoft-excel-associate.png` — Sanitized Microsoft Office Specialist: Excel Associate (Microsoft 365 Apps) certificate (`experience.html` only; verification ID redacted)
+- `cert-pwc-business-analytics.jpg` — Sanitized Business Analytics and Consulting Program (ASDC & PwC Academy) certificate (`experience.html` only; verification QR redacted)
+- `plate-financial-model.svg` — Legacy financial model schematic (unlinked)
+- `plate-powerbi-dashboard.svg` — Legacy Power BI dashboard schematic (unlinked)
+- `plate-excel-automation.svg` — Legacy Excel automation schematic (unlinked)
+- `plate-sql-analytics.svg` — Legacy SQL analytics schematic (unlinked)
+- `experience-architecture.jpg` — Full-bleed hero tower architectural facade (`experience.html` only)
+- `creative-cinema.jpg` — Full-bleed hero cinema lens, pen & notebook still life (`creative.html` only, preserved unlinked)
+- `contact-minimal.jpg` — Full-bleed hero slate portfolio & pen still life (`contact.html` only)

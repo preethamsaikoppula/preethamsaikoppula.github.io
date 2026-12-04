@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" fill="none">
+  <rect width="800" height="440" fill="#1A1B1D"/>
+  <rect x="44" y="44" width="6" height="24" fill="#D72638"/>
+  <text x="64" y="61" font-family="monospace" font-size="12" fill="#F5F5F3" letter-spacing="1.5">CURRICULUM ARCHITECTURE: SPECIALISED DIVISIONS</text>
+  <rect x="44" y="92" width="342" height="304" fill="#292B2E" stroke="#C5CBD2" stroke-width="1"/>
+  <rect x="44" y="92" width="342" height="4" fill="#D72638"/>
+  <text x="64" y="124" font-family="monospace" font-size="11" fill="#C5CBD2">FINANCE DIVISION</text>
+  <text x="64" y="156" font-family="Georgia, serif" font-size="24" fill="#F5F5F3">Finance Track</text>
+  <line x1="64" y1="176" x2="366" y2="176" stroke="#45484D" stroke-width="1"/>
+  <rect x="64" y="198" width="10" height="10" fill="#D72638"/>
+  <text x="86" y="207" font-family="sans-serif" font-size="13" fill="#F5F5F3">Financial Management</text>
+  <rect x="64" y="232" width="10" height="10" fill="#C5CBD2"/>
+  <text x="86" y="241" font-family="sans-serif" font-size="13" fill="#DCDCD8">Financial Analysis</text>
+  <rect x="64" y="266" width="10" height="10" fill="#C5CBD2"/>
+  <text x="86" y="275" font-family="sans-serif" font-size="13" fill="#DCDCD8">Financial Modelling</text>
+  <rect x="64" y="300" width="10" height="10" fill="#C5CBD2"/>
+  <text x="86" y="309" font-family="sans-serif" font-size="13" fill="#DCDCD8">Investment Research</text>
+  <rect x="64" y="334" width="10" height="10" fill="#C5CBD2"/>
+  <text x="86" y="343" font-family="sans-serif" font-size="13" fill="#DCDCD8">Financial Statement Analysis</text>
+  <rect x="414" y="92" width="342" height="304" fill="#292B2E" stroke="#C5CBD2" stroke-width="1"/>
+  <rect x="414" y="92" width="342" height="4" fill="#D72638"/>
+  <text x="434" y="124" font-family="monospace" font-size="11" fill="#C5CBD2">TECHNICAL DIVISION</text>
+  <text x="434" y="156" font-family="Georgia, serif" font-size="24" fill="#F5F5F3">Technical Track</text>
+  <line x1="434" y1="176" x2="736" y2="176" stroke="#45484D" stroke-width="1"/>
+  <rect x="434" y="194" width="10" height="10" fill="#D72638"/>
+  <text x="456" y="203" font-family="sans-serif" font-size="13" fill="#F5F5F3">Microsoft Excel</text>
+  <rect x="434" y="224" width="10" height="10" fill="#C5CBD2"/>
+  <text x="456" y="233" font-family="sans-serif" font-size="13" fill="#DCDCD8">Advanced Excel</text>
+  <rect x="434" y="254" width="10" height="10" fill="#C5CBD2"/>
+  <text x="456" y="263" font-family="sans-serif" font-size="13" fill="#DCDCD8">Power BI</text>
+  <rect x="434" y="284" width="10" height="10" fill="#C5CBD2"/>
+  <text x="456" y="293" font-family="sans-serif" font-size="13" fill="#DCDCD8">SQL</text>
+  <rect x="434" y="314" width="10" height="10" fill="#C5CBD2"/>
+  <text x="456" y="323" font-family="sans-serif" font-size="13" fill="#DCDCD8">Data Analytics</text>
+  <rect x="434" y="344" width="10" height="10" fill="#C5CBD2"/>
+  <text x="456" y="353" font-family="sans-serif" font-size="13" fill="#DCDCD8">Dashboard Development</text>
+</svg>

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#1A1B1D"/>
+  <rect x="24" y="24" width="752" height="452" stroke="#36393D" stroke-width="1"/>
+
+  <!-- Top Editorial Bar -->
+  <rect x="44" y="44" width="712" height="40" fill="#292B2E" stroke="#45484D" stroke-width="1"/>
+  <rect x="44" y="44" width="6" height="40" fill="#D72638"/>
+  <text x="64" y="69" font-family="monospace" font-size="12" fill="#F5F5F3" letter-spacing="1.4">ASIAN PAINTS // DCF VALUATION ARCHITECTURE (FY17A–FY31E)</text>
+
+  <!-- Left Panel: Valuation Structure & WACC Inputs -->
+  <rect x="44" y="102" width="232" height="354" fill="#222427" stroke="#45484D" stroke-width="1"/>
+  <text x="62" y="128" font-family="monospace" font-size="11" fill="#C5CBD2" letter-spacing="1">MODEL ARCHITECTURE</text>
+  <line x1="62" y1="140" x2="258" y2="140" stroke="#45484D" stroke-width="1"/>
+
+  <rect x="62" y="156" width="196" height="46" fill="#292B2E" stroke="#45484D" stroke-width="1"/>
+  <text x="74" y="175" font-family="monospace" font-size="9.5" fill="#989DA4">REVENUE TRAJECTORY</text>
+  <text x="74" y="193" font-family="monospace" font-size="11" fill="#F5F5F3">15,062 &#8594; 35,584 &#8594; 50,917</text>
+
+  <rect x="62" y="212" width="196" height="46" fill="#292B2E" stroke="#45484D" stroke-width="1"/>
+  <text x="74" y="231" font-family="monospace" font-size="9.5" fill="#989DA4">10Y MEDIAN GROWTH / Rf / Rm</text>
+  <text x="74" y="249" font-family="monospace" font-size="11" fill="#F5F5F3">7.43%  |  6.85%  |  8.84%</text>
+
+  <rect x="62" y="268" width="196" height="46" fill="#292B2E" stroke="#45484D" stroke-width="1"/>
+  <text x="74" y="287" font-family="monospace" font-size="9.5" fill="#989DA4">BETA / DEBT / MARKET CAP</text>
+  <text x="74" y="305" font-family="monospace" font-size="11" fill="#F5F5F3">0.30 | 3,929 | 250,063 Cr</text>
+
+  <rect x="62" y="328" width="196" height="112" fill="#1A1B1D" stroke="#D72638" stroke-width="1"/>
+  <rect x="62" y="328" width="4" height="112" fill="#D72638"/>
+  <text x="76" y="349" font-family="monospace" font-size="10" fill="#D72638" letter-spacing="0.8">INDEPENDENT AUDIT</text>
+  <text x="76" y="369" font-family="monospace" font-size="9.5" fill="#C5CBD2">350 FORMULA CELLS CHECKED</text>
+  <text x="76" y="388" font-family="monospace" font-size="9.5" fill="#989DA4">&#8226; EV DOUBLE-COUNT (H20)</text>
+  <text x="76" y="406" font-family="monospace" font-size="9.5" fill="#989DA4">&#8226; SHARE UNIT INVERSION (H25)</text>
+  <text x="76" y="424" font-family="monospace" font-size="9.5" fill="#989DA4">&#8226; WACC CAPM / WEIGHT REVIEW</text>
+
+  <!-- Right Top: Historical vs Forecast Revenue Trajectory -->
+  <rect x="294" y="102" width="462" height="168" fill="#222427" stroke="#45484D" stroke-width="1"/>
+  <text x="314" y="128" font-family="monospace" font-size="11" fill="#C5CBD2" letter-spacing="1">REVENUE PROGRESSION (HISTORICAL FY17A–26A &#8594; FORECAST FY27E–31E)</text>
+
+  <!-- Baseline & Grid -->
+  <line x1="314" y1="238" x2="736" y2="238" stroke="#52565C" stroke-width="1"/>
+  <line x1="314" y1="192" x2="736" y2="192" stroke="#313438" stroke-width="1"/>
+  <line x1="314" y1="152" x2="736" y2="152" stroke="#313438" stroke-width="1"/>
+
+  <!-- Schematic Trajectory Nodes (3 verified anchor milestones) -->
+  <rect x="332" y="210" width="90" height="28" fill="#52565C"/>
+  <text x="377" y="202" text-anchor="middle" font-family="monospace" font-size="10" fill="#C5CBD2">15,061.99</text>
+  <text x="377" y="255" text-anchor="middle" font-family="monospace" font-size="10" fill="#989DA4">FY17A BASE</text>
+
+  <line x1="422" y1="210" x2="480" y2="176" stroke="#767A80" stroke-width="1.5" stroke-dasharray="4 3"/>
+
+  <rect x="480" y="176" width="90" height="62" fill="#C5CBD2"/>
+  <text x="525" y="168" text-anchor="middle" font-family="monospace" font-size="10" fill="#F5F5F3">35,583.54</text>
+  <text x="525" y="255" text-anchor="middle" font-family="monospace" font-size="10" fill="#C5CBD2">FY26A ACTUAL</text>
+
+  <line x1="570" y1="176" x2="628" y2="150" stroke="#D72638" stroke-width="1.5"/>
+
+  <rect x="628" y="150" width="90" height="88" fill="#D72638"/>
+  <text x="673" y="142" text-anchor="middle" font-family="monospace" font-size="10" fill="#F5F5F3">50,916.84</text>
+  <text x="673" y="255" text-anchor="middle" font-family="monospace" font-size="10" fill="#F5F5F3">FY31E FORECAST</text>
+
+  <!-- Right Bottom: Unlevered Free Cash Flow & Bridge Audit -->
+  <rect x="294" y="288" width="462" height="168" fill="#222427" stroke="#45484D" stroke-width="1"/>
+  <text x="314" y="314" font-family="monospace" font-size="11" fill="#C5CBD2" letter-spacing="1">UFCF FORECAST &amp; EV BRIDGE VERIFICATION</text>
+
+  <!-- Left Sub-block: UFCF Anchors -->
+  <rect x="314" y="330" width="206" height="110" fill="#292B2E" stroke="#45484D" stroke-width="1"/>
+  <text x="328" y="352" font-family="monospace" font-size="10" fill="#989DA4">UNLEVERED FREE CASH FLOW</text>
+  <line x1="328" y1="362" x2="506" y2="362" stroke="#36393D" stroke-width="1"/>
+  <text x="328" y="382" font-family="monospace" font-size="10.5" fill="#C5CBD2">FY26A :  1,246.82</text>
+  <text x="328" y="403" font-family="monospace" font-size="10.5" fill="#F5F5F3">FY27E :  5,619.43</text>
+  <text x="328" y="424" font-family="monospace" font-size="10.5" fill="#D72638">FY31E :  6,345.66</text>
+
+  <!-- Right Sub-block: DCF Bridge Comparison -->
+  <rect x="534" y="330" width="202" height="110" fill="#1A1B1D" stroke="#45484D" stroke-width="1"/>
+  <text x="548" y="352" font-family="monospace" font-size="10" fill="#989DA4">DCF PV BRIDGE AUDIT</text>
+  <line x1="548" y1="362" x2="722" y2="362" stroke="#36393D" stroke-width="1"/>
+  <text x="548" y="382" font-family="monospace" font-size="10" fill="#C5CBD2">PV UFCF  :  24,867.00</text>
+  <text x="548" y="403" font-family="monospace" font-size="10" fill="#C5CBD2">PV TV    : 169,738.71</text>
+  <text x="548" y="424" font-family="monospace" font-size="10" fill="#D72638">SUM CHECK: 194,605.71</text>
+</svg>
